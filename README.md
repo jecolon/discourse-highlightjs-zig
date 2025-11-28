@@ -29,7 +29,7 @@ sample `zig` code for the preview.
 
 This file is ignored by Discourse and is only used to preview syntax highlighting locally before pushing the new version.
 
-Once done, copy the `zig_language_definition()` language definition function over to `common/head_tag.html`, which is 
+Once done, copy the `zig_language_definition()` language definition function over to `./javascripts/discourse/api-initializers/init-theme.js`, which is 
 the file loaded by Discourse.
 
 **Note**. When updating the version of Highlight.js, you also need to update the version referenced by the `<script>` tag:
